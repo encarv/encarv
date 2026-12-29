@@ -4,6 +4,15 @@ I'm José, a marketer who builds. I work in B2B growth and marketing operations,
 
 I grew up in Puerto Rico and work in France, in my third language.
 
+### Currently
+
+- Writing about marketing numbers that look great and mean nothing
+- Making a volleyball video game, for no business reason whatsoever
+
+*My code is stored in an Arctic vault. My UTMs were not ready for that.*
+
 ### Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/jose-encarnacion) · [YouTube](https://www.youtube.com/@joseencarnacionsaiter)
+
+<img src="milkshake.png" alt="Hand-drawn milkshake beside a red Japanese seal" width="260">
