@@ -14,6 +14,6 @@ I'm from Puerto Rico, home of the coquí, a tiny frog that is very loud and know
 
 ---
 
-[![encarv.com](https://img.shields.io/badge/encarv.com-141414?style=flat)](https://encarv.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/jose-encarnacion) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@joseencarnacionsaiter)
+[![encarv.com](https://img.shields.io/badge/encarv.com-141414?style=flat)](https://encarv.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/encarv) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/askencarv) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@askencarv)
 
 *My code is stored in an Arctic vault. My UTMs were not ready for that.*
