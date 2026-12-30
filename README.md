@@ -1,19 +1,17 @@
 # I'm José 🐸
 
-**Growth marketer for B2B services**, from Puerto Rico, based in Toulouse.
+**You do the marketing alone. I build tools that make it lighter.**
 
-I use AI to build the marketing tools I can't find, and I share how on [YouTube](https://www.youtube.com/@askencarv), for people who do marketing alone. I speak three languages and still argue about UTMs in all of them. The frog is a coquí, it's from home.
+When you're the whole marketing team, you write the posts, run the campaigns, fix the tracking, and then someone asks you to prove it worked. I know that job. After more than ten years in marketing, I use AI to build the tools I was missing.
+
+### Start here
+
+1. **Try** the tools as I release them. First a Bullshit Eraser for your LinkedIn posts, then a cleaner for your UTMs
+2. **Ask** me anything on [LinkedIn](https://www.linkedin.com/in/encarv) or [X](https://x.com/askencarv)
+3. **Watch** the AI tutorials for marketers I'm preparing for [YouTube](https://www.youtube.com/@askencarv), no coding needed
+
+The goal is less time proving that marketing works, and more time doing it.
 
 ---
 
-### Currently
-
-- Running growth and marketing operations: attribution, lead scoring, reporting, and the AI agents behind them
-- Building a 6v6 volleyball game for the browser. I used to play, so I have opinions
-- Making small tools, starting with a Bullshit Eraser for LinkedIn posts
-
----
-
-[![encarv.com](https://img.shields.io/badge/encarv.com-141414?style=flat)](https://encarv.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/encarv) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/askencarv) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@askencarv)
-
-*My code is stored in an Arctic vault. My UTMs were not ready for that.*
+From Puerto Rico, based in Toulouse. I'm also building a volleyball game, because not everything needs a KPI.
