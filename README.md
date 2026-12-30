@@ -1,8 +1,8 @@
 # I'm José 🐸
 
-**Growth marketer for B2B services. I build the tools I need, and a few that nobody needs.**
+**Growth marketer for B2B services**, from Puerto Rico, based in Toulouse.
 
-I'm from Puerto Rico, home of the coquí, a tiny frog that is very loud and knows exactly who it's singing to. Most marketing stops at loud. I work on the second part, from France, in my third language.
+I use AI to build the marketing tools I can't find, and I share how on [YouTube](https://www.youtube.com/@askencarv), for people who do marketing alone. I speak three languages and still argue about UTMs in all of them. The frog is a coquí, it's from home.
 
 ---
 
