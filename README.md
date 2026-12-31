@@ -7,8 +7,8 @@ When you're the whole marketing team, you write the posts, run the campaigns, fi
 ### Start here
 
 1. **Try** the tools as I release them. First a Bullshit Eraser for your LinkedIn posts, then a cleaner for your UTMs
-2. **Ask** me anything on [LinkedIn](https://www.linkedin.com/in/encarv) or [X](https://x.com/askencarv)
-3. **Watch** the AI tutorials for marketers I'm preparing for [YouTube](https://www.youtube.com/@askencarv), no coding needed
+2. **Ask** me anything on [LinkedIn](https://www.linkedin.com/in/encarv) or [X](https://x.com/AskEncarv)
+3. **Watch** the AI tutorials for marketers I'm preparing for [YouTube](https://www.youtube.com/@AskEncarv), no coding needed
 
 The goal is less time proving that marketing works, and more time doing it.
 
