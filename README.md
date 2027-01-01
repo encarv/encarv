@@ -14,4 +14,4 @@ The goal is less time proving that marketing works, and more time doing it.
 
 ---
 
-From Puerto Rico, based in Toulouse. I'm also building a volleyball game, because not everything needs a KPI.
+From Puerto Rico, based in Toulouse. I'm also building [a volleyball game](https://github.com/encarv/remate), because not everything needs a KPI.
